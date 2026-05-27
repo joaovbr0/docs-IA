@@ -1,0 +1,20 @@
+# Playwright
+.playwright-mcp/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Python
+
+.venv
+
+# code review
+
+.code-review-graph

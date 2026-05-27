@@ -1,0 +1,122 @@
+Skip to main content
+
+🎉 NextAuth.js is now part of [Better Auth](https://better-auth.com)!
+
+[![NextAuth Logo](/img/logo/logo-xs.png)![NextAuth Logo](/img/logo/logo-xs.png)
+
+**NextAuth.js**](/)[Documentation](/getting-started/introduction)[Tutorials](/tutorials)[FAQ](/faq)[Security](/security)
+
+[v4](/getting-started/introduction)
+
+* [v4](/getting-started/introduction)
+* [v3](/v3/getting-started/introduction)
+* [All Releases](https://github.com/nextauthjs/next-auth/releases)
+
+[npm](https://www.npmjs.com/package/next-auth)[GitHub](https://github.com/nextauthjs/next-auth)
+
+Search
+
+* [Getting Started](/getting-started/introduction)
+
+  + [Introduction](/getting-started/introduction)
+  + [Getting Started](/getting-started/example)
+  + [Client API](/getting-started/client)
+  + [REST API](/getting-started/rest-api)
+  + [TypeScript](/getting-started/typescript)
+  + [Upgrade Guide (v4)](/getting-started/upgrade-v4)
+* [Configuration](/configuration/initialization)
+* [Providers](/providers/)
+* [Adapters](/adapters)
+* [Warnings](/warnings)
+* [Errors](/errors)
+* [Deployment](/deployment)
+* [Guides](/guides/)
+
+* Getting Started
+* Introduction
+Version: v4
+
+On this page
+
+# Introduction
+
+## About NextAuth.js[​](#about-nextauthjs "Direct link to heading")
+
+NextAuth.js is a complete open-source authentication solution for [Next.js](http://nextjs.org/) applications.
+
+It is designed from the ground up to support Next.js and Serverless.
+
+[Check out the example code](/getting-started/example) to see how easy it is to use NextAuth.js for authentication.
+
+### Flexible and easy to use[​](#flexible-and-easy-to-use "Direct link to heading")
+
+* Designed to work with any [OAuth service, it supports OAuth 1.0, 1.0A, 2.0 and OpenID Connect](/providers)
+* Built-in support for [many popular sign-in services](/configuration/providers/oauth)
+* Supports [email / passwordless authentication](/providers/email)
+* Supports stateless authentication with [any backend](https://authjs.dev/getting-started/database) (Active Directory, LDAP, etc)
+* Supports both JSON Web Tokens and database sessions
+* Designed for Serverless but runs anywhere (AWS Lambda, Docker, Heroku, etc…)
+
+### Own your own data[​](#own-your-own-data "Direct link to heading")
+
+NextAuth.js can be used with or without a database.
+
+* An open-source solution that allows you to keep control of your data
+* Supports Bring Your Own Database (BYOD) and can be used with any database
+* Built-in support for [MySQL, MariaDB, Postgres, SQL Server, MongoDB and SQLite](/configuration/databases)
+* Works great with databases from popular hosting providers
+* Can also be used *without a database* (e.g. OAuth + JWT)
+
+*Note: Email sign-in requires a database to be configured to store single-use verification tokens.*
+
+### Secure by default[​](#secure-by-default "Direct link to heading")
+
+* Promotes the use of passwordless sign-in mechanisms
+* Designed to be secure by default and encourage best practices for safeguarding user data
+* Uses Cross-Site Request Forgery Tokens on POST routes (sign in, sign out)
+* Default cookie policy aims for the most restrictive policy appropriate for each cookie
+* When JSON Web Tokens are enabled, they are encrypted by default (JWE) with A256GCM
+* Auto-generates symmetric signing and encryption keys for developer convenience
+* Features tab/window syncing and keepalive messages to support short-lived sessions
+* Attempts to implement the latest guidance published by [Open Web Application Security Project](https://owasp.org/)
+
+Advanced options allow you to define your own routines to handle controlling what accounts are allowed to sign in, for encoding and decoding JSON Web Tokens and to set custom cookie security policies and session properties, so you can control who can sign in and how often sessions have to be re-validated.
+
+## Credits[​](#credits "Direct link to heading")
+
+NextAuth.js is now owned and maintained by [Better Auth Inc.](https://better-auth.com) The project continues to be open source and is only possible [thanks to contributors](/contributors).
+
+## Getting Started[​](#getting-started "Direct link to heading")
+
+[Check out the example code](/getting-started/example) to see how easy it is to use NextAuth.js for authentication.
+
+[Edit this page](https://github.com/nextauthjs/next-auth/edit/v4/docs/docs/getting-started/introduction.md)
+
+Last updated on **Oct 22, 2025** by **Bereket Engida**
+
+[Next
+
+Getting Started](/getting-started/example)
+
+* [About NextAuth.js](#about-nextauthjs)
+  + [Flexible and easy to use](#flexible-and-easy-to-use)
+  + [Own your own data](#own-your-own-data)
+  + [Secure by default](#secure-by-default)
+* [Credits](#credits)
+* [Getting Started](#getting-started)
+
+About NextAuth.js
+
+* [Introduction](/getting-started/introduction)
+
+Download
+
+* [GitHub](https://github.com/nextauthjs/next-auth)
+* [NPM](https://www.npmjs.com/package/next-auth)
+
+Acknowledgements
+
+* [Contributors](/contributors)
+* [Images by unDraw](https://undraw.co/)
+
+NextAuth.js © Better Auth Inc. 2026
